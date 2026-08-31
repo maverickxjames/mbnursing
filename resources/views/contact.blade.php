@@ -36,12 +36,12 @@
             <div class="space-y-4 text-xs md:text-sm text-slate-600">
                 <p class="flex items-start gap-2.5">
                     <i data-lucide="map-pin" class="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5"></i>
-                    <span><strong>Campus Address:</strong><br>MB College of Paramedical & Nursing Education, Mahaveer Nagar, Kota, Rajasthan, India - 324005</span>
+                    <span><strong>Campus Address:</strong><br>MB College of Paramedical & Nursing Education, Sector-B, Rangbari Road, Mahaveer Nagar-3, Kota (Raj.) 324005</span>
                 </p>
                 <hr class="border-slate-100">
                 <p class="flex items-center gap-2.5">
                     <i data-lucide="clock" class="w-5 h-5 text-teal-600 flex-shrink-0"></i>
-                    <span><strong>Office Hours:</strong> 9:00 AM - 5:00 PM (Mon - Sat)</span>
+                    <span><strong>Office Hours:</strong> 10:00 AM - 5:00 PM (Mon - Sat)</span>
                 </p>
             </div>
         </div>
@@ -58,16 +58,16 @@
                 <div class="space-y-2">
                     <span class="block text-[10px] font-extrabold text-slate-400 uppercase tracking-widest">Phone Hotlines</span>
                     <p class="flex justify-between">
-                        <span>Admission Cell:</span>
-                        <a href="tel:+912942400001" class="font-bold text-blue-950 hover:underline">+91 294 240 0001</a>
+                        <span>Office Lines:</span>
+                        <a href="tel:9950480602" class="font-bold text-blue-950 hover:underline">9950480602 / 9694230330</a>
                     </p>
                     <p class="flex justify-between">
                         <span>Principal Desk:</span>
-                        <a href="tel:+912942400002" class="font-bold text-blue-950 hover:underline">+91 294 240 0002</a>
+                        <a href="tel:9694230330" class="font-bold text-blue-950 hover:underline">9694230330 (Dr. Manthan Tiwari)</a>
                     </p>
                     <p class="flex justify-between">
                         <span>General Enquiry:</span>
-                        <a href="tel:+912942400000" class="font-bold text-blue-950 hover:underline">+91 294 240 0000</a>
+                        <a href="tel:9950480602" class="font-bold text-blue-950 hover:underline">9694230330 / 9950480602</a>
                     </p>
                 </div>
 
@@ -78,15 +78,15 @@
                     <span class="block text-[10px] font-extrabold text-slate-400 uppercase tracking-widest">Email Channels</span>
                     <p class="flex justify-between">
                         <span>Admissions:</span>
-                        <a href="mailto:admissions@mbnursing.org" class="font-bold text-teal-600 hover:underline">admissions@mbnursing.org</a>
+                        <a href="mailto:mbnursingkota@gmail.com" class="font-bold text-teal-600 hover:underline">mbnursingkota@gmail.com</a>
                     </p>
                     <p class="flex justify-between">
-                        <span>HR & Careers:</span>
-                        <a href="mailto:hr@mbnursing.org" class="font-bold text-teal-600 hover:underline">hr@mbnursing.org</a>
+                        <span>HR & Dean Desk:</span>
+                        <a href="mailto:manthantiwari1981@gmail.com" class="font-bold text-teal-600 hover:underline">manthantiwari1981@gmail.com</a>
                     </p>
                     <p class="flex justify-between">
                         <span>General Queries:</span>
-                        <a href="mailto:info@mbnursing.org" class="font-bold text-teal-600 hover:underline">info@mbnursing.org</a>
+                        <a href="mailto:mbnursingkota@gmail.com" class="font-bold text-teal-600 hover:underline">mbnursingkota@gmail.com</a>
                     </p>
                 </div>
             </div>

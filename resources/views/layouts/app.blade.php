@@ -52,17 +52,17 @@
     <div class="bg-blue-950 text-slate-100 text-xs py-2 px-4 border-b border-blue-900">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
             <div class="flex flex-wrap justify-center md:justify-start items-center gap-4">
-                <a href="tel:+912942400000" class="flex items-center gap-1.5 hover:text-amber-400 transition">
+                <a href="tel:9694230330" class="flex items-center gap-1.5 hover:text-amber-400 transition">
                     <i data-lucide="phone" class="w-3.5 h-3.5 text-amber-400"></i>
                     <span>+91 96942 30330</span>
                 </a>
-                <a href="mailto:info@mbnursing.org" class="flex items-center gap-1.5 hover:text-amber-400 transition">
+                <a href="mailto:mbnursingkota@gmail.com" class="flex items-center gap-1.5 hover:text-amber-400 transition">
                     <i data-lucide="mail" class="w-3.5 h-3.5 text-amber-400"></i>
-                    <span>info@mbnursing.org</span>
+                    <span>mbnursingkota@gmail.com</span>
                 </a>
                 <span class="flex items-center gap-1.5">
                     <i data-lucide="clock" class="w-3.5 h-3.5 text-amber-400"></i>
-                    <span>Office: 9:00 AM - 5:00 PM (Mon - Sat)</span>
+                    <span>Office: 10:00 AM - 5:00 PM (Mon - Sat)</span>
                 </span>
             </div>
             <div class="flex items-center gap-4">
@@ -291,15 +291,15 @@
                 <div class="text-sm space-y-4">
                     <p class="flex items-start gap-2.5">
                         <i data-lucide="map-pin" class="w-5 h-5 text-amber-400 flex-shrink-0 mt-0.5"></i>
-                        <span>MB College of Paramedical & Nursing Education, Mahaveer Nagar, Kota, Rajasthan, India - 324005</span>
+                        <span>MB College of Paramedical & Nursing Education, Sector-B, Rangbari Road, Mahaveer Nagar-3, Kota (Raj.) 324005</span>
                     </p>
                     <p class="flex items-center gap-2.5">
                         <i data-lucide="phone-call" class="w-4 h-4 text-amber-400"></i>
-                        <span>Admin Office: +91 294 240 0001</span>
+                        <span>Admin Office: 9950480602 / 9694230330</span>
                     </p>
                     <p class="flex items-center gap-2.5">
                         <i data-lucide="mail-open" class="w-4 h-4 text-amber-400"></i>
-                        <span>admissions@mbnursing.org</span>
+                        <span>mbnursingkota@gmail.com</span>
                     </p>
                     <div class="mt-4 pt-4 border-t border-blue-900/60 flex gap-2">
                         <span class="text-xs text-slate-400">Google Maps:</span>

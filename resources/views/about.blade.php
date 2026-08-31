@@ -64,7 +64,7 @@
                     OUR VISION
                 </h4>
                 <p class="text-xs leading-relaxed text-slate-200">
-                    To be recognized globally as a center of excellence in nursing education and clinical research, producing healthcare professionals who lead with knowledge, skill, and compassion.
+                    To be a center of excellence in Nursing education, research and health-care service, producing competent, compassionate and ethical nursing professionals who contribute to improving global health and community well-being.
                 </p>
             </div>
             <hr class="border-blue-800">
@@ -73,20 +73,28 @@
                     <i data-lucide="target" class="w-5 h-5"></i>
                     OUR MISSION
                 </h4>
-                <p class="text-xs leading-relaxed text-slate-200">
-                    Provide state-of-the-art facilities and experienced mentoring to nurture competent clinical nurses. Promote critical thinking and research to address evolving healthcare requirements, emphasizing ethical nursing codes.
-                </p>
+                <ul class="text-xs space-y-2 text-slate-200">
+                    <li class="flex items-start gap-1.5">• To provide high quality nursing education that integrates theory, clinical practice and research.</li>
+                    <li class="flex items-start gap-1.5">• To develop skilled, competent and compassionate nurses committed to patient-centered care.</li>
+                    <li class="flex items-start gap-1.5">• To promote evidence-based practice, innovation and life-long learning in nursing.</li>
+                    <li class="flex items-start gap-1.5">• To encourage research and community outreach programs that improve health outcomes.</li>
+                    <li class="flex items-start gap-1.5">• To uphold professional ethics, leadership and social responsibility in health care services.</li>
+                </ul>
             </div>
             <hr class="border-blue-800">
             <div>
                 <h4 class="font-extrabold text-amber-400 text-base flex items-center gap-2 mb-2.5">
                     <i data-lucide="check-square" class="w-5 h-5"></i>
-                    OBJECTIVES
+                    CORE VALUES
                 </h4>
-                <ul class="text-xs space-y-2 text-slate-200">
-                    <li class="flex items-start gap-1.5">✓ Implement integrated clinical teaching models.</li>
-                    <li class="flex items-start gap-1.5">✓ Maintain a high staff-to-student coaching ratio.</li>
-                    <li class="flex items-start gap-1.5">✓ Achieve 100% placement through training partnerships.</li>
+                <ul class="text-xs space-y-1.5 text-slate-200 grid grid-cols-2 gap-2">
+                    <li class="flex items-start gap-1.5">✓ Compassion</li>
+                    <li class="flex items-start gap-1.5">✓ Excellence</li>
+                    <li class="flex items-start gap-1.5">✓ Integrity</li>
+                    <li class="flex items-start gap-1.5">✓ Respect</li>
+                    <li class="flex items-start gap-1.5">✓ Accountability</li>
+                    <li class="flex items-start gap-1.5">✓ Leadership</li>
+                    <li class="flex items-start gap-1.5">✓ Professionalism</li>
                 </ul>
             </div>
         </div>
@@ -102,10 +110,10 @@
             <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950">History & Trust Write-Up</h3>
             <div class="prose prose-slate text-sm leading-relaxed text-slate-600 space-y-4">
                 <p>
-                    MB College of Paramedical & Nursing Education was established in the year <strong>2012</strong> by the <em>Sumit Bal Vidhyalaya Shiksha Vikas Samiti</em>, Mahaveer Nagar, Kota. Under the society registration number <strong>286/80-81</strong>, the college was established with the vision of offering elite healthcare training in Kota and the state of Rajasthan.
+                    MB College of Paramedical & Nursing Education was established in the year <strong>2007</strong> by the <em>Sumit Bal Vidhyalaya Shiksha Vikas Samiti</em>, Mahaveer Nagar, Kota. Under the society registration number <strong>286/80-81</strong>, the college was established with the vision of offering elite healthcare training in Kota and the state of Rajasthan.
                 </p>
                 <p>
-                    Starting with a General Nursing and Midwifery (GNM) course in 2012, the society expanded its clinical offerings to paramedical sciences and higher nursing degrees. Today, the institution houses over 500 active students and has graduated more than 1,200 nursing and paramedical professionals serving in major hospital groups.
+                    Starting with a General Nursing and Midwifery (GNM) course in 2007, the society expanded its clinical offerings to paramedical sciences and higher nursing degrees. Today, the institution houses over 500 active students and has graduated more than 1,200 nursing and paramedical professionals serving in major hospital groups.
                 </p>
             </div>
         </div>

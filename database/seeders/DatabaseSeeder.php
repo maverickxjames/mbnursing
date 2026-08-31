@@ -121,134 +121,116 @@ class DatabaseSeeder extends Seeder
 
         // 5. Seed Leadership Messages
         \App\Models\LeadershipMessage::create([
-            'name' => 'Dr. Mary D\'Souza',
-            'designation' => 'Principal & Dean',
+            'name' => 'Dr. Manthan Tiwari',
+            'designation' => 'Principal',
             'photo_url' => 'https://images.unsplash.com/photo-1594824813573-246434de83fb?auto=format&fit=crop&w=300&q=80',
-            'message' => 'Welcome to MB College of Paramedical & Nursing Education. Our mission is to produce highly skilled, empathetic, and professional nurses. Nursing is more than a profession; it is a calling. With our advanced labs, MBS teaching hospital postings, and dedicated tutors, we prepare you for global healthcare pathways.',
+            'message' => 'It gives me immense pleasure to welcome you to our College of Nursing, an institution committed to excellence in nursing education, research, and compassionate healthcare. Our mission is to prepare competent, ethical, and skilled nursing professionals who are capable of meeting the evolving healthcare needs of society. At our college, we believe that nursing is not just a profession but a noble service to humanity. We provide a student-centered learning environment supported by experienced faculty, modern laboratories, advanced clinical training, and opportunities for research and community outreach. We encourage our students to develop critical thinking, leadership qualities, professional ethics, and lifelong learning habits that will help them excel in their careers. Our focus is on holistic development, enabling students to become confident healthcare professionals who uphold the highest standards of patient care. I invite you to explore our website to learn more about our academic programs, facilities, achievements, and vibrant campus life. Together, let us strive towards excellence and contribute meaningfully to the healthcare sector. I wish all our students success in their academic journey and future careers.',
             'order' => 1,
         ]);
 
         \App\Models\LeadershipMessage::create([
-            'name' => 'Dr. Devendra Kumar',
+            'name' => 'Director',
             'designation' => 'Director & Trustee',
             'photo_url' => 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80',
-            'message' => 'Sumit Bal Vidhyalaya Shiksha Vikas Samiti was established with the commitment to elevate professional education standards in Kota. MB College of Paramedical & Nursing Education stands as a proud example of our vision, providing top-class clinical exposure and job readiness to students from all walks of life.',
+            'message' => 'Welcome to MB College of Paramedical & Nursing Education, Kota. Our nursing institute is benchmarking in the field of Nursing education and its practices. Nursing is not merely a profession - it is a noble service that combines knowledge, skill, compassion, commitment and humanity. Our aim is to provide an educational environment where students develop strong professional competencies, critical thinking, ethical values, leadership qualities and a genuine spirit of caring. At our college, we strive to provide quality education through innovative teaching, meaningful clinical exposure, research opportunities and community-oriented health care activities. I firmly believe that our students are not only future of nursing profession but also important contributors to health and well being of society. With the dedicated support of our faculty and staff, we are committed to nurturing confident, competent, compassionate and responsible nursing professionals. I extend my sincere appreciation to our faculty, staff, students, parents and well wishers for their continued support and contribution to growth of our institution. Let us continue to learn, serve, lead and make a meaningful difference in lives of others. With Best Wishes for a bright and successful future.',
             'order' => 2,
         ]);
 
-        // 6. Seed Staff / Faculty
+        // 6. Seed Staff / Faculty (The 9 official client members)
         \App\Models\Staff::create([
-            'name' => 'Dr. Mary D\'Souza',
-            'designation' => 'Principal & Dean',
-            'qualification' => 'M.Sc. Nursing, Ph.D. in Nursing',
-            'department' => 'Administration',
-            'experience_years' => 18,
+            'name' => 'Dr. Manthan Tiwari',
+            'designation' => 'Professor Cum Principal',
+            'qualification' => 'M.Sc. Nursing, Ph.D.',
+            'department' => 'Community Health Nursing',
+            'experience_years' => 20,
             'photo_url' => 'https://images.unsplash.com/photo-1594824813573-246434de83fb?auto=format&fit=crop&w=300&q=80',
             'type' => 'admin_head',
-            'extra_info' => '15+ research papers in international medical journals',
+            'extra_info' => 'Head of Institution and Dean of Nursing Academics',
             'order' => 1,
         ]);
 
         \App\Models\Staff::create([
-            'name' => 'Prof. Joseph Fernandes',
-            'designation' => 'Vice Principal',
-            'qualification' => 'M.Sc. Nursing (Medical-Surgical)',
-            'department' => 'Administration',
-            'experience_years' => 14,
+            'name' => 'Mr. Pavan Kumar',
+            'designation' => 'Professor Cum Vice Principal',
+            'qualification' => 'M.Sc. Nursing',
+            'department' => 'Obstetrics & Gynaecological Nursing',
+            'experience_years' => 15,
             'photo_url' => 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80',
             'type' => 'admin_head',
-            'extra_info' => 'Critical Care and emergency response training expert',
+            'extra_info' => 'Coordinating clinical postings and academic controls',
             'order' => 2,
         ]);
 
         \App\Models\Staff::create([
-            'name' => 'Mrs. Preeti Sen',
-            'designation' => 'HOD',
+            'name' => 'Mr. Umesh Panchal',
+            'designation' => 'Professor Cum HOD of Department',
             'qualification' => 'M.Sc. Nursing',
-            'department' => 'Child Health Nursing',
-            'experience_years' => 10,
+            'department' => 'Medical Surgical Nursing (Cardio Thoracic)',
+            'experience_years' => 14, // 14.5 rounded to 14
             'type' => 'hod',
             'order' => 3,
         ]);
 
         \App\Models\Staff::create([
-            'name' => 'Mr. Rajesh Patel',
-            'designation' => 'HOD',
+            'name' => 'Mrs. Jisha Zachariah',
+            'designation' => 'Associate Professor & HOD of Department',
             'qualification' => 'M.Sc. Nursing',
-            'department' => 'Community Health Nursing',
-            'experience_years' => 12,
+            'department' => 'Obstetrics and Gynaecological Nursing',
+            'experience_years' => 13, // 13.5
             'type' => 'hod',
             'order' => 4,
         ]);
 
         \App\Models\Staff::create([
-            'name' => 'Mrs. Anju Vyas',
-            'designation' => 'HOD',
+            'name' => 'Mr. Manish Jain',
+            'designation' => 'Associate Professor & HOD of Department',
             'qualification' => 'M.Sc. Nursing',
-            'department' => 'Obstetrics & Gynecology Nursing',
-            'experience_years' => 11,
+            'department' => 'Mental Health Nursing',
+            'experience_years' => 12,
             'type' => 'hod',
             'order' => 5,
         ]);
 
         \App\Models\Staff::create([
-            'name' => 'Dr. S. K. Nair',
-            'designation' => 'HOD',
-            'qualification' => 'Ph.D., M.Sc. Nursing',
-            'department' => 'Medical-Surgical Nursing',
-            'experience_years' => 13,
+            'name' => 'Mr. Koushal Kishore',
+            'designation' => 'Assistant Professor & HOD',
+            'qualification' => 'M.Sc. Nursing',
+            'department' => 'Child Health Nursing',
+            'experience_years' => 9,
             'type' => 'hod',
             'order' => 6,
         ]);
 
         \App\Models\Staff::create([
-            'name' => 'Mr. Sunil Sharma',
-            'designation' => 'Assistant Professor',
-            'qualification' => 'M.Sc. Nursing',
-            'department' => 'Mental Health Nursing',
-            'experience_years' => 7,
+            'name' => 'Ms. Varsha Sharma',
+            'designation' => 'Nursing Tutor & Assistant Professor',
+            'qualification' => 'B.Sc. Nursing',
+            'department' => 'Community Health Nursing',
+            'experience_years' => 10,
             'type' => 'tutor',
             'order' => 7,
         ]);
 
         \App\Models\Staff::create([
-            'name' => 'Mrs. Reena Chawla',
-            'designation' => 'Associate Professor',
-            'qualification' => 'M.Sc. Nursing',
-            'department' => 'Obstetrics & Gynecology',
-            'experience_years' => 9,
+            'name' => 'Mr. Sangam Anand',
+            'designation' => 'Nursing Tutor Cum Clinical Instructor',
+            'qualification' => 'B.Sc. Nursing',
+            'department' => 'Clinical',
+            'experience_years' => 2,
             'type' => 'tutor',
+            'extra_info' => 'Assistance for HOD',
             'order' => 8,
         ]);
 
         \App\Models\Staff::create([
-            'name' => 'Ms. Pooja Meena',
-            'designation' => 'Nursing Tutor',
+            'name' => 'Mrs. Bhamana Namdev',
+            'designation' => 'Nursing Tutor Cum Clinical Instructor',
             'qualification' => 'B.Sc. Nursing',
-            'department' => 'Community Health',
+            'department' => 'Clinical',
             'experience_years' => 4,
             'type' => 'tutor',
+            'extra_info' => 'Assistance for HOD',
             'order' => 9,
-        ]);
-
-        \App\Models\Staff::create([
-            'name' => 'Mr. Vikram Rathore',
-            'designation' => 'Nursing Tutor',
-            'qualification' => 'B.Sc. Nursing',
-            'department' => 'Nursing Foundations',
-            'experience_years' => 3,
-            'type' => 'tutor',
-            'order' => 10,
-        ]);
-
-        \App\Models\Staff::create([
-            'name' => 'Mrs. Shirley Mathew',
-            'designation' => 'Clinical Instructor',
-            'qualification' => 'B.Sc. Nursing',
-            'department' => 'Pediatric Nursing Lab',
-            'experience_years' => 5,
-            'type' => 'tutor',
-            'order' => 11,
         ]);
     }
 }

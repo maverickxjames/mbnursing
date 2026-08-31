@@ -105,22 +105,22 @@
                         </thead>
                         <tbody class="divide-y divide-slate-100 bg-white">
                             <tr>
-                                <td class="p-3 font-bold text-blue-950">Dr. Mary D'Souza</td>
+                                <td class="p-3 font-bold text-blue-950">Dr. Manthan Tiwari</td>
                                 <td class="p-3">Principal</td>
                                 <td class="p-3 text-teal-700 font-semibold">Chairperson</td>
-                                <td class="p-3">principal@mbnursing.org</td>
+                                <td class="p-3">manthantiwari1981@gmail.com</td>
                             </tr>
                             <tr>
-                                <td class="p-3 font-bold text-blue-950">Prof. Joseph Fernandes</td>
+                                <td class="p-3 font-bold text-blue-950">Mr. Pavan Kumar</td>
                                 <td class="p-3">Vice Principal</td>
                                 <td class="p-3 text-slate-700 font-semibold">Coordinator</td>
-                                <td class="p-3">grievance@mbnursing.org</td>
+                                <td class="p-3">mbnursingkota@gmail.com</td>
                             </tr>
                             <tr>
-                                <td class="p-3 font-bold text-blue-950">Mrs. Preeti Sen</td>
-                                <td class="p-3">HOD (Pediatrics)</td>
+                                <td class="p-3 font-bold text-blue-950">Mrs. Jisha Zachariah</td>
+                                <td class="p-3">Associate Professor & HOD</td>
                                 <td class="p-3 text-slate-700 font-semibold">Welfare Member</td>
-                                <td class="p-3">preeti@mbnursing.org</td>
+                                <td class="p-3">mbnursingkota@gmail.com</td>
                             </tr>
                         </tbody>
                     </table>
