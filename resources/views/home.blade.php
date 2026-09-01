@@ -119,81 +119,87 @@
 <section class="py-16 md:py-24 bg-white border-y border-slate-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-2xl mx-auto mb-16">
-            <span class="text-xs font-extrabold text-teal-600 uppercase tracking-wider block mb-2">Our Programs</span>
-            <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950 mb-4">Nursing Programs Offered</h3>
+<!-- Course Showcase -->
+<section class="py-16 md:py-24 bg-white border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-xs font-extrabold text-teal-600 uppercase tracking-wider block mb-2">Our Academic Program</span>
+            <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950 mb-3">Bachelor of Science in Nursing</h3>
             <p class="text-sm text-slate-500">
-                Explore our state-approved, council-recognized undergraduate and postgraduate nursing programs designed to prepare you for global healthcare careers.
+                A premier 4-year degree program affiliated to RUHS Jaipur and approved by INC & RNC, equipping students with high-level clinical and healthcare leadership skills.
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <!-- GNM -->
-            <div class="bg-slate-50 rounded-2xl border border-slate-100 hover:border-blue-100 hover:shadow-lg transition-all duration-300 p-6 flex flex-col h-full group">
-                <div class="bg-amber-400/20 text-amber-800 w-12 h-12 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition duration-300">
-                    <i data-lucide="heart-pulse" class="w-6 h-6"></i>
+        <div class="bg-gradient-to-br from-slate-50 to-blue-50/40 rounded-3xl border border-slate-200 p-8 lg:p-12 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wider">
+                    <i data-lucide="award" class="w-4 h-4 text-teal-700"></i>
+                    B.Sc. Nursing (4 Academic Years)
                 </div>
-                <h4 class="font-extrabold text-lg text-blue-950 mb-2">GNM</h4>
-                <p class="text-xs font-semibold text-teal-600 mb-4 uppercase tracking-wider">General Nursing & Midwifery</p>
-                <ul class="text-xs text-slate-500 space-y-2 mb-6 flex-grow">
-                    <li class="flex items-center gap-1.5"><i data-lucide="calendar" class="w-3.5 h-3.5 text-blue-900"></i> Duration: 3 Years</li>
-                    <li class="flex items-center gap-1.5"><i data-lucide="users" class="w-3.5 h-3.5 text-blue-900"></i> Intake: 60 Seats</li>
-                    <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-teal-600"></i> 10+2 with PCB (40% marks)</li>
-                </ul>
-                <a href="{{ route('courses') }}#gnm" class="text-xs font-bold text-blue-900 hover:text-amber-500 flex items-center gap-1 mt-auto">
-                    Details & Fee Structure <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-                </a>
+                
+                <h4 class="text-2xl lg:text-3xl font-extrabold text-blue-950 leading-tight">
+                    Comprehensive 4-Year Clinical Degree with 60 Approved Seats
+                </h4>
+
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Designed according to the Indian Nursing Council (INC) syllabus, combining classroom lectures, advanced simulation laboratories, and extensive clinical rotations at Kota's top government and teaching hospitals.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                    <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/70 shadow-2xs">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-teal-600 flex-shrink-0 mt-0.5"></i>
+                        <div>
+                            <strong class="block text-xs text-blue-950 font-bold">10+2 with PCB & English</strong>
+                            <span class="text-[11px] text-slate-500">Min 45% aggregate in qualifying exam</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/70 shadow-2xs">
+                        <i data-lucide="calendar" class="w-5 h-5 text-blue-900 flex-shrink-0 mt-0.5"></i>
+                        <div>
+                            <strong class="block text-xs text-blue-950 font-bold">Age Requirement</strong>
+                            <span class="text-[11px] text-slate-500">Min 17 years by 31st Dec</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/70 shadow-2xs">
+                        <i data-lucide="building-2" class="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5"></i>
+                        <div>
+                            <strong class="block text-xs text-blue-950 font-bold">Hospital Postings</strong>
+                            <span class="text-[11px] text-slate-500">MBS Hospital & JK Lon Hospital</span>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/70 shadow-2xs">
+                        <i data-lucide="shield-check" class="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5"></i>
+                        <div>
+                            <strong class="block text-xs text-blue-950 font-bold">Council Approvals</strong>
+                            <span class="text-[11px] text-slate-500">INC, RNC & Govt. of Rajasthan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <a href="{{ route('courses') }}" class="px-6 py-3 bg-blue-900 hover:bg-blue-950 text-white font-bold rounded-xl text-xs flex items-center gap-2 shadow transition">
+                        <span>Course Details & Fee Structure</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="{{ route('admissions') }}" class="px-6 py-3 bg-white hover:bg-slate-100 text-blue-950 font-bold rounded-xl text-xs border border-slate-200 flex items-center gap-2 shadow-2xs transition">
+                        <span>Admissions 2026-27</span>
+                    </a>
+                </div>
             </div>
 
-            <!-- B.Sc Nursing -->
-            <div class="bg-slate-50 rounded-2xl border border-slate-100 hover:border-blue-100 hover:shadow-lg transition-all duration-300 p-6 flex flex-col h-full group">
-                <div class="bg-teal-500/20 text-teal-800 w-12 h-12 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition duration-300">
-                    <i data-lucide="award" class="w-6 h-6"></i>
+            <div class="lg:col-span-5 relative">
+                <div class="relative rounded-2xl overflow-hidden shadow-lg border-4 border-white">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=700&q=80" alt="B.Sc Nursing Students" class="w-full h-80 lg:h-96 object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-blue-950/80 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-4 left-4 right-4 text-white">
+                        <span class="inline-block px-2.5 py-1 bg-teal-500 text-blue-950 font-extrabold text-[10px] rounded uppercase tracking-wider mb-1">Flagship Degree Program</span>
+                        <h5 class="font-bold text-sm">B.Sc. Nursing Degree (4 Years)</h5>
+                        <p class="text-xs text-slate-200">Affiliated to RUHS Jaipur | Recognized by INC</p>
+                    </div>
                 </div>
-                <h4 class="font-extrabold text-lg text-blue-950 mb-2">B.Sc. Nursing</h4>
-                <p class="text-xs font-semibold text-teal-600 mb-4 uppercase tracking-wider">Bachelor of Science in Nursing</p>
-                <ul class="text-xs text-slate-500 space-y-2 mb-6 flex-grow">
-                    <li class="flex items-center gap-1.5"><i data-lucide="calendar" class="w-3.5 h-3.5 text-blue-900"></i> Duration: 4 Years</li>
-                    <li class="flex items-center gap-1.5"><i data-lucide="users" class="w-3.5 h-3.5 text-blue-900"></i> Intake: 60 Seats</li>
-                    <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-teal-600"></i> 10+2 with PCB (45% marks)</li>
-                </ul>
-                <a href="{{ route('courses') }}#bsc" class="text-xs font-bold text-blue-900 hover:text-amber-500 flex items-center gap-1 mt-auto">
-                    Details & Fee Structure <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-                </a>
             </div>
 
-            <!-- Post Basic B.Sc -->
-            <div class="bg-slate-50 rounded-2xl border border-slate-100 hover:border-blue-100 hover:shadow-lg transition-all duration-300 p-6 flex flex-col h-full group">
-                <div class="bg-blue-500/20 text-blue-800 w-12 h-12 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition duration-300">
-                    <i data-lucide="graduation-cap" class="w-6 h-6"></i>
-                </div>
-                <h4 class="font-extrabold text-lg text-blue-950 mb-2">Post Basic B.Sc.</h4>
-                <p class="text-xs font-semibold text-teal-600 mb-4 uppercase tracking-wider">Post Basic B.Sc. Nursing</p>
-                <ul class="text-xs text-slate-500 space-y-2 mb-6 flex-grow">
-                    <li class="flex items-center gap-1.5"><i data-lucide="calendar" class="w-3.5 h-3.5 text-blue-900"></i> Duration: 2 Years</li>
-                    <li class="flex items-center gap-1.5"><i data-lucide="users" class="w-3.5 h-3.5 text-blue-900"></i> Intake: 30 Seats</li>
-                    <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-teal-600"></i> Registered GNM Passout</li>
-                </ul>
-                <a href="{{ route('courses') }}#postbasic" class="text-xs font-bold text-blue-900 hover:text-amber-500 flex items-center gap-1 mt-auto">
-                    Details & Fee Structure <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-                </a>
-            </div>
-
-            <!-- M.Sc Nursing -->
-            <div class="bg-slate-50 rounded-2xl border border-slate-100 hover:border-blue-100 hover:shadow-lg transition-all duration-300 p-6 flex flex-col h-full group">
-                <div class="bg-purple-500/20 text-purple-800 w-12 h-12 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition duration-300">
-                    <i data-lucide="stethoscope" class="w-6 h-6"></i>
-                </div>
-                <h4 class="font-extrabold text-lg text-blue-950 mb-2">M.Sc. Nursing</h4>
-                <p class="text-xs font-semibold text-teal-600 mb-4 uppercase tracking-wider">Master of Science in Nursing</p>
-                <ul class="text-xs text-slate-500 space-y-2 mb-6 flex-grow">
-                    <li class="flex items-center gap-1.5"><i data-lucide="calendar" class="w-3.5 h-3.5 text-blue-900"></i> Duration: 2 Years</li>
-                    <li class="flex items-center gap-1.5"><i data-lucide="users" class="w-3.5 h-3.5 text-blue-900"></i> Intake: 25 Seats</li>
-                    <li class="flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-teal-600"></i> B.Sc Nursing + 1 Yr Exp.</li>
-                </ul>
-                <a href="{{ route('courses') }}#msc" class="text-xs font-bold text-blue-900 hover:text-amber-500 flex items-center gap-1 mt-auto">
-                    Details & Fee Structure <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-                </a>
-            </div>
         </div>
     </div>
 </section>
@@ -287,11 +293,7 @@
                 <div>
                     <label class="block text-xs font-bold text-slate-600 mb-1.5 uppercase">Select Course *</label>
                     <select name="course" required class="w-full px-4 py-2.5 border border-slate-200 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-900">
-                        <option value="">-- Choose Course --</option>
-                        <option value="GNM">General Nursing & Midwifery (GNM)</option>
-                        <option value="BSc Nursing">Bachelor of Science in Nursing (B.Sc.)</option>
-                        <option value="Post Basic BSc">Post Basic B.Sc. Nursing</option>
-                        <option value="MSc Nursing">Master of Science in Nursing (M.Sc.)</option>
+                        <option value="B.Sc. Nursing (4 Years)" selected>Bachelor of Science in Nursing (B.Sc. Nursing - 4 Years)</option>
                     </select>
                 </div>
                 <div>

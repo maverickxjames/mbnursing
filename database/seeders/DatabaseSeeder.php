@@ -48,11 +48,11 @@ class DatabaseSeeder extends Seeder
         Menu::create(['name' => 'Legal Certificates', 'url' => '/about#certificates', 'parent_id' => $mAbout->id, 'order' => 4]);
 
         $mAcademics = Menu::create(['name' => 'Academics', 'url' => '/courses', 'order' => 3]);
-        Menu::create(['name' => 'All Courses Overview', 'url' => '/courses', 'parent_id' => $mAcademics->id, 'order' => 1]);
-        Menu::create(['name' => 'B.Sc. Nursing (4 Years)', 'url' => '/courses#bsc', 'parent_id' => $mAcademics->id, 'order' => 2]);
-        Menu::create(['name' => 'GNM Diploma (3 Years)', 'url' => '/courses#gnm', 'parent_id' => $mAcademics->id, 'order' => 3]);
-        Menu::create(['name' => 'Post Basic B.Sc. (2 Years)', 'url' => '/courses#postbasic', 'parent_id' => $mAcademics->id, 'order' => 4]);
-        Menu::create(['name' => 'M.Sc. Nursing (2 Years)', 'url' => '/courses#msc', 'parent_id' => $mAcademics->id, 'order' => 5]);
+        Menu::create(['name' => 'B.Sc. Nursing (4 Years)', 'url' => '/courses', 'parent_id' => $mAcademics->id, 'order' => 1]);
+        Menu::create(['name' => 'INC Eligibility Criteria', 'url' => '/courses#eligibility', 'parent_id' => $mAcademics->id, 'order' => 2]);
+        Menu::create(['name' => 'Year-Wise Curriculum', 'url' => '/courses#curriculum', 'parent_id' => $mAcademics->id, 'order' => 3]);
+        Menu::create(['name' => 'Fee Structure', 'url' => '/courses#fees', 'parent_id' => $mAcademics->id, 'order' => 4]);
+        Menu::create(['name' => 'Career & Scope', 'url' => '/courses#career-scope', 'parent_id' => $mAcademics->id, 'order' => 5]);
 
         $mAdmissions = Menu::create(['name' => 'Admissions', 'url' => '/admissions', 'order' => 4]);
         Menu::create(['name' => 'How to Apply', 'url' => '/admissions#procedure', 'parent_id' => $mAdmissions->id, 'order' => 1]);
@@ -72,7 +72,7 @@ class DatabaseSeeder extends Seeder
 
         // 3. Seed Marquee Alert Ticker Items
         Alert::create([
-            'text' => '🚨 Admissions Open for GNM, B.Sc. Nursing & M.Sc. Nursing (Session 2026-27). Last date to apply: 30th Sept 2026.',
+            'text' => '🚨 Admissions Open for B.Sc. Nursing 4-Year Degree (Session 2026-27). Last date to apply: 30th Sept 2026.',
             'link' => '/admissions',
             'type' => 'info',
         ]);

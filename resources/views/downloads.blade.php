@@ -73,8 +73,8 @@
                 <!-- Fee Structure -->
                 <tr>
                     <td class="p-4">
-                        <div class="font-bold text-blue-950">Fee Structure sheet (All Courses)</div>
-                        <div class="text-[10px] text-slate-400">Tuition fees, caution deposits, exam fees, and hostel charges list.</div>
+                        <div class="font-bold text-blue-950">B.Sc. Nursing Fee Structure Sheet</div>
+                        <div class="text-[10px] text-slate-400">Tuition fees, caution deposits, clinical posting fees, and hostel charges list.</div>
                     </td>
                     <td class="p-4"><span class="bg-red-100 text-red-800 text-[10px] font-bold px-2 py-0.5 rounded uppercase">PDF File</span></td>
                     <td class="p-4">180 KB</td>
@@ -88,7 +88,7 @@
                 <!-- Syllabus -->
                 <tr>
                     <td class="p-4">
-                        <div class="font-bold text-blue-950">B.Sc. & GNM Curriculum / Syllabus Summary</div>
+                        <div class="font-bold text-blue-950">B.Sc. Nursing (4-Year) Curriculum / Syllabus Summary</div>
                         <div class="text-[10px] text-slate-400">Subject wise credit hours allocation according to Indian Nursing Council regulations.</div>
                     </td>
                     <td class="p-4"><span class="bg-red-100 text-red-800 text-[10px] font-bold px-2 py-0.5 rounded uppercase">PDF File</span></td>

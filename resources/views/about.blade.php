@@ -110,10 +110,13 @@
             <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950">History & Trust Write-Up</h3>
             <div class="prose prose-slate text-sm leading-relaxed text-slate-600 space-y-4">
                 <p>
-                    MB College of Paramedical & Nursing Education was established in the year <strong>2007</strong> by the <em>Sumit Bal Vidhyalaya Shiksha Vikas Samiti</em>, Mahaveer Nagar, Kota. Under the society registration number <strong>286/80-81</strong>, the college was established with the vision of offering elite healthcare training in Kota and the state of Rajasthan.
+                    MB College of Paramedical & Nursing Education, Kota was established in the year <strong>2007</strong> by the <em>Sumit Bal Vidhyalaya Shiksha Vikas Samiti</em>, Mahaveer Nagar, Kota with the vision of providing quality nursing education and preparing competent, compassionate and responsible nursing professionals.
                 </p>
                 <p>
-                    Starting with a General Nursing and Midwifery (GNM) course in 2007, the society expanded its clinical offerings to paramedical sciences and higher nursing degrees. Today, the institution houses over 500 active students and has graduated more than 1,200 nursing and paramedical professionals serving in major hospital groups.
+                    Since its inception, the institution has been committed to academic excellence, clinical training, professional ethics and holistic development of students. The college provides a supportive, caring environment with qualified faculty, well equipped classrooms, laboratories, library facilities and clinical learning opportunities.
+                </p>
+                <p>
+                    Students are encouraged to develop their knowledge, skills, leadership abilities and commitment to patient-centered care. Over the years, the college has continued to grow and contribute to the nursing profession by preparing graduates who serve with dedication in hospitals, communities and various healthcare settings. Today, we continue our journey towards excellence in nursing education, research, healthcare services and community development.
                 </p>
             </div>
         </div>

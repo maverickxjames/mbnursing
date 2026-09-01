@@ -141,11 +141,7 @@
                     <div>
                         <label class="block text-xs font-bold text-slate-600 mb-1.5 uppercase">Interested Course</label>
                         <select name="course" class="w-full px-4 py-2.5 border border-slate-200 rounded-lg text-xs md:text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-900">
-                            <option value="">-- Choose Course --</option>
-                            <option value="GNM" {{ old('course') == 'GNM' ? 'selected' : '' }}>General Nursing (GNM)</option>
-                            <option value="BSc Nursing" {{ old('course') == 'BSc Nursing' ? 'selected' : '' }}>Bachelor Degree (B.Sc.)</option>
-                            <option value="Post Basic BSc" {{ old('course') == 'Post Basic BSc' ? 'selected' : '' }}>Post Basic B.Sc.</option>
-                            <option value="MSc Nursing" {{ old('course') == 'MSc Nursing' ? 'selected' : '' }}>Master Degree (M.Sc.)</option>
+                            <option value="B.Sc. Nursing (4 Years)" selected>Bachelor of Science in Nursing (B.Sc. Nursing - 4 Years)</option>
                         </select>
                     </div>
                 </div>
@@ -166,22 +162,30 @@
             </form>
         </div>
 
-        <!-- Google Maps Location Frame Mockup -->
+        <!-- Google Maps Location -->
         <div class="space-y-4">
-            <h4 class="font-extrabold text-blue-950 text-lg flex items-center gap-2">
-                <i data-lucide="map-pin" class="text-teal-600"></i>
-                Google Maps Location
-            </h4>
-            <div class="h-64 w-full bg-slate-100 rounded-2xl overflow-hidden border border-slate-200 relative flex items-center justify-center text-center p-6 text-slate-500">
-                <div class="space-y-2">
-                    <i data-lucide="navigation" class="w-8 h-8 mx-auto text-slate-400 animate-bounce"></i>
-                    <p class="font-bold text-xs md:text-sm text-blue-950">Kota, Rajasthan, India (Coordinates: 25.1800° N, 75.8300° E)</p>
-                    <p class="text-[10px] text-slate-400">Located in Mahaveer Nagar area, Kota, Rajasthan.</p>
-                    <a href="https://maps.google.com/?q=25.18,75.83" target="_blank" class="inline-block mt-3 px-4 py-1.5 bg-blue-900 text-white text-[10px] font-bold rounded-lg hover:bg-blue-950 transition">
-                        Open in Google Maps Application
-                    </a>
-                </div>
+            <div class="flex items-center justify-between">
+                <h4 class="font-extrabold text-blue-950 text-lg flex items-center gap-2">
+                    <i data-lucide="map-pin" class="text-teal-600"></i>
+                    Campus Location (Google Maps)
+                </h4>
+                <a href="https://www.google.com/maps?q=25.137335864771533,75.8382852985362" target="_blank" class="text-xs font-bold text-teal-600 hover:text-blue-900 flex items-center gap-1">
+                    <span>Open in Maps</span>
+                    <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
             </div>
+            <div class="h-80 w-full bg-slate-100 rounded-2xl overflow-hidden border border-slate-200 shadow-sm relative">
+                <iframe 
+                    class="w-full h-full border-0" 
+                    src="https://maps.google.com/maps?q=25.137335864771533,75.8382852985362&hl=en&z=16&output=embed" 
+                    loading="lazy" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <p class="text-xs text-slate-500 flex items-center gap-1.5">
+                <i data-lucide="crosshair" class="w-4 h-4 text-teal-600"></i>
+                <span><strong>GPS Coordinates:</strong> 25.137335864771533, 75.8382852985362 (Sector-B, Rangbari Road, Mahaveer Nagar-3, Kota)</span>
+            </p>
         </div>
 
     </div>

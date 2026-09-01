@@ -301,10 +301,11 @@
                         <i data-lucide="mail-open" class="w-4 h-4 text-amber-400"></i>
                         <span>mbnursingkota@gmail.com</span>
                     </p>
-                    <div class="mt-4 pt-4 border-t border-blue-900/60 flex gap-2">
-                        <span class="text-xs text-slate-400">Google Maps:</span>
-                        <a href="https://maps.google.com/?q=25.18,75.83" target="_blank" class="text-xs text-amber-400 font-semibold hover:underline">
-                            Coordinates: 25.1800° N, 75.8300° E
+                    <div class="mt-4 pt-4 border-t border-blue-900/60 flex flex-col gap-1">
+                        <span class="text-xs text-slate-400">Google Maps Location:</span>
+                        <a href="https://www.google.com/maps?q=25.137335864771533,75.8382852985362" target="_blank" class="text-xs text-amber-400 font-semibold hover:underline flex items-center gap-1">
+                            <span>GPS: 25.1373° N, 75.8383° E</span>
+                            <i data-lucide="external-link" class="w-3 h-3"></i>
                         </a>
                     </div>
                 </div>
