@@ -81,23 +81,9 @@
     <header class="bg-white shadow-sm sticky top-0 z-40" x-data="{ mobileMenuOpen: false }">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
-                <!-- Logo & Brand Info matching user letterhead -->
-                <a href="{{ route('home') }}" class="flex h-14 sm:h-16 items-stretch select-none text-white leading-none tracking-normal shadow hover:shadow-md transition">
-                    <!-- Green MB Block -->
-                    <div class="bg-[#72B143] px-3 sm:px-4 flex items-center justify-center font-extrabold text-xl sm:text-2xl tracking-tighter">
-                        MB
-                    </div>
-                    <!-- Right double block -->
-                    <div class="flex flex-col flex-1 min-w-[140px] sm:min-w-[180px]">
-                        <!-- Orange Top Block -->
-                        <div class="bg-[#D86B3F] flex-1 px-2.5 sm:px-3 flex items-center font-extrabold text-[9px] sm:text-[10px] text-white uppercase tracking-wider">
-                            College of Paramedical &
-                        </div>
-                        <!-- Blue Bottom Block -->
-                        <div class="bg-[#285392] flex-1 px-2.5 sm:px-3 flex items-center font-black text-[10px] sm:text-xs text-white uppercase tracking-wide">
-                            Nursing Education
-                        </div>
-                    </div>
+                <!-- Logo & Brand Image -->
+                <a href="{{ route('home') }}" class="flex items-center select-none py-1 hover:opacity-90 transition">
+                    <img src="{{ asset('images/logo.png') }}" alt="MB College of Paramedical & Nursing Education, Kota" class="h-14 sm:h-16 w-auto object-contain">
                 </a>
 
                 <!-- Desktop Navigation Menu -->
@@ -222,25 +208,11 @@
 
             <!-- Column 1: College Profile -->
             <div>
-                <div class="flex items-stretch select-none text-white leading-none tracking-normal mb-5 shadow-sm">
-                    <!-- Green MB Block -->
-                    <div class="bg-[#72B143] px-3 flex items-center justify-center font-extrabold text-xl tracking-tighter">
-                        MB
-                    </div>
-                    <!-- Right double block -->
-                    <div class="flex flex-col">
-                        <!-- Orange Top Block -->
-                        <div class="bg-[#D86B3F] py-1 px-2 font-extrabold text-[8px] text-white uppercase tracking-wider">
-                            College of Paramedical &
-                        </div>
-                        <!-- Blue Bottom Block -->
-                        <div class="bg-[#285392] py-1 px-2 font-black text-[10px] text-white uppercase tracking-wide">
-                            Nursing Education
-                        </div>
-                    </div>
-                </div>
+                <a href="{{ route('home') }}" class="inline-flex items-center select-none mb-5 bg-white p-2.5 rounded-xl shadow-sm hover:opacity-95 transition">
+                    <img src="{{ asset('images/logo.png') }}" alt="MB College of Paramedical & Nursing Education, Kota" class="h-12 w-auto object-contain">
+                </a>
                 <p class="text-xs leading-relaxed mb-6">
-                    A premier healthcare educational institution established in 2012. Governed by Sumit Bal Vidhyalaya Shiksha Vikas Samiti, Mahaveer Nagar, Kota.
+                    A premier healthcare educational institution established in 2007. Governed by Sumit Bal Vidhyalaya Shiksha Vikas Samiti, Mahaveer Nagar, Kota.
                 </p>
                 <div class="text-[11px] text-slate-400 space-y-1.5">
                     <p class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-3.5 h-3.5 text-teal-400"></i> INC Approved (No. 18-27/3798 INC)</p>

@@ -23,50 +23,60 @@
 <!-- Main Section -->
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 space-y-16" x-data="{ 
     filter: 'all', 
-    activeImage: null,
-    items: @json($galleryItems)
+    activeImage: null 
 }">
 
     <!-- Filter Controls Header -->
     <div class="flex flex-wrap items-center justify-center gap-2 border-b border-slate-200 pb-6">
-        <button @click="filter = 'all'" :class="filter === 'all' ? 'bg-blue-900 text-white font-bold' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" class="px-4 py-2 rounded-lg text-xs md:text-sm transition-all focus:outline-none">
+        <button @click="filter = 'all'" :class="filter === 'all' ? 'bg-blue-900 text-white font-bold shadow' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 font-semibold'" class="px-4 py-2 rounded-xl text-xs md:text-sm transition-all focus:outline-none cursor-pointer">
             Show All
         </button>
-        <button @click="filter = 'academic'" :class="filter === 'academic' ? 'bg-blue-900 text-white font-bold' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" class="px-4 py-2 rounded-lg text-xs md:text-sm transition-all focus:outline-none">
+        <button @click="filter = 'academic'" :class="filter === 'academic' ? 'bg-blue-900 text-white font-bold shadow' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 font-semibold'" class="px-4 py-2 rounded-xl text-xs md:text-sm transition-all focus:outline-none cursor-pointer">
             Seminars & Labs
         </button>
-        <button @click="filter = 'cultural'" :class="filter === 'cultural' ? 'bg-blue-900 text-white font-bold' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" class="px-4 py-2 rounded-lg text-xs md:text-sm transition-all focus:outline-none">
+        <button @click="filter = 'cultural'" :class="filter === 'cultural' ? 'bg-blue-900 text-white font-bold shadow' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 font-semibold'" class="px-4 py-2 rounded-xl text-xs md:text-sm transition-all focus:outline-none cursor-pointer">
             Cultural Events
         </button>
-        <button @click="filter = 'sports'" :class="filter === 'sports' ? 'bg-blue-900 text-white font-bold' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" class="px-4 py-2 rounded-lg text-xs md:text-sm transition-all focus:outline-none">
+        <button @click="filter = 'sports'" :class="filter === 'sports' ? 'bg-blue-900 text-white font-bold shadow' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 font-semibold'" class="px-4 py-2 rounded-xl text-xs md:text-sm transition-all focus:outline-none cursor-pointer">
             Sports Day
         </button>
-        <button @click="filter = 'graduation'" :class="filter === 'graduation' ? 'bg-blue-900 text-white font-bold' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'" class="px-4 py-2 rounded-lg text-xs md:text-sm transition-all focus:outline-none">
+        <button @click="filter = 'graduation'" :class="filter === 'graduation' ? 'bg-blue-900 text-white font-bold shadow' : 'bg-slate-100 text-slate-600 hover:bg-slate-200 font-semibold'" class="px-4 py-2 rounded-xl text-xs md:text-sm transition-all focus:outline-none cursor-pointer">
             Convocation
         </button>
     </div>
 
     <!-- Gallery Photos Grid -->
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        <template x-for="item in items" :key="item.id">
-            <div x-show="filter === 'all' || filter === item.type"
-                x-transition:enter="transition ease-out duration-300"
+        @forelse($galleryItems as $item)
+            <div x-show="filter === 'all' || filter === '{{ $item->type }}'"
+                x-transition:enter="transition ease-out duration-200"
                 x-transition:enter-start="opacity-0 scale-95"
                 x-transition:enter-end="opacity-100 scale-100"
-                class="bg-white rounded-2xl overflow-hidden border border-slate-100 shadow-sm hover:shadow-md transition group cursor-pointer"
-                @click="activeImage = item">
+                class="bg-white rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm hover:shadow-md transition group cursor-pointer"
+                @click="activeImage = {
+                    title: '{{ addslashes($item->title) }}',
+                    url: '{{ $item->url }}',
+                    type: '{{ $item->type }}'
+                }">
                 <div class="relative overflow-hidden aspect-video bg-slate-100">
-                    <img :src="item.url" :alt="item.title" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                    <div class="absolute inset-0 bg-blue-950/20 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
-                        <i data-lucide="eye" class="text-white w-8 h-8"></i>
+                    <img src="{{ $item->url }}" alt="{{ $item->title }}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy">
+                    <div class="absolute inset-0 bg-blue-950/30 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                        <span class="p-2.5 rounded-full bg-white/20 backdrop-blur-sm text-white">
+                            <i data-lucide="eye" class="w-6 h-6"></i>
+                        </span>
                     </div>
                 </div>
                 <div class="p-4">
-                    <span class="text-[10px] uppercase font-bold text-teal-600 tracking-wider block mb-1" x-text="item.type"></span>
-                    <h4 class="font-extrabold text-sm text-blue-950" x-text="item.title"></h4>
+                    <span class="text-[10px] uppercase font-bold text-teal-600 tracking-wider block mb-1">{{ $item->type }}</span>
+                    <h4 class="font-extrabold text-sm text-blue-950">{{ $item->title }}</h4>
                 </div>
             </div>
-        </template>
+        @empty
+            <div class="col-span-full py-16 text-center text-slate-400">
+                <i data-lucide="image" class="w-12 h-12 mx-auto mb-3 opacity-40"></i>
+                <p class="text-sm font-semibold">No campus photos published yet.</p>
+            </div>
+        @endforelse
     </div>
 
     <!-- Lightbox Modal for Gallery Images -->
@@ -74,7 +84,7 @@
         <div class="bg-white rounded-2xl shadow-2xl max-w-3xl w-full overflow-hidden border border-slate-100" @click.away="activeImage = null">
             <!-- Modal Body -->
             <div class="relative bg-black aspect-video flex items-center justify-center">
-                <button @click="activeImage = null" class="absolute top-4 right-4 z-10 bg-black/60 hover:bg-black text-white p-2 rounded-full transition">
+                <button @click="activeImage = null" class="absolute top-4 right-4 z-10 bg-black/60 hover:bg-black text-white p-2 rounded-full transition cursor-pointer">
                     <i data-lucide="x" class="w-5 h-5"></i>
                 </button>
                 <img :src="activeImage?.url" :alt="activeImage?.title" class="max-h-[480px] w-auto object-contain">
@@ -82,7 +92,6 @@
             <div class="p-6 space-y-2">
                 <span class="text-[10px] uppercase font-bold text-teal-600 tracking-wider block" x-text="activeImage?.type"></span>
                 <h4 class="font-extrabold text-lg text-blue-950" x-text="activeImage?.title"></h4>
-                <p class="text-xs text-slate-500 leading-relaxed" x-text="activeImage?.description"></p>
             </div>
         </div>
     </div>

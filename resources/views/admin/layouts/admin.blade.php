@@ -34,9 +34,9 @@
             <button @click="sidebarOpen = !sidebarOpen" class="lg:hidden p-1.5 hover:bg-blue-900 rounded-lg transition">
                 <i data-lucide="menu" class="w-5 h-5"></i>
             </button>
-            <a href="{{ route('home') }}" class="font-extrabold text-sm tracking-tight flex items-center gap-2 hover:opacity-85 transition">
-                <span class="bg-[#72B143] px-2 py-0.5 rounded font-black text-xs">MB</span>
-                <span>ADMIN PANEL</span>
+            <a href="{{ route('home') }}" class="font-extrabold text-sm tracking-tight flex items-center gap-2.5 hover:opacity-85 transition bg-white/10 px-2.5 py-1 rounded-xl">
+                <img src="{{ asset('images/logo.png') }}" alt="MB Logo" class="h-8 w-auto object-contain bg-white rounded-lg p-0.5">
+                <span class="text-xs font-bold tracking-wider">ADMIN PANEL</span>
             </a>
         </div>
 
@@ -78,6 +78,18 @@
                     <span>Dashboard</span>
                 </a>
 
+                <!-- Homepage Manager -->
+                <a href="{{ route('admin.homepage') }}" class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-semibold transition {{ request()->routeIs('admin.homepage*') ? 'bg-blue-950 text-white border-l-4 border-teal-500' : 'hover:bg-slate-800 hover:text-white' }}">
+                    <i data-lucide="layout-template" class="w-4 h-4"></i>
+                    <span>Homepage Manager</span>
+                </a>
+
+                <!-- Course & Fee Manager -->
+                <a href="{{ route('admin.course') }}" class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-semibold transition {{ request()->routeIs('admin.course*') ? 'bg-blue-950 text-white border-l-4 border-teal-500' : 'hover:bg-slate-800 hover:text-white' }}">
+                    <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                    <span>Course & Fee Manager</span>
+                </a>
+
                 <!-- Inquiries (Staff, Admin, Superadmin) -->
                 <a href="{{ route('admin.inquiries.index') }}" class="flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-semibold transition {{ request()->routeIs('admin.inquiries*') ? 'bg-blue-950 text-white border-l-4 border-teal-500' : 'hover:bg-slate-800 hover:text-white' }}">
                     <span class="flex items-center gap-2.5">
@@ -99,6 +111,32 @@
                 </a>
 
                 @if(Auth::user()->isAdmin())
+                    <span class="block text-[10px] font-extrabold tracking-widest text-slate-500 uppercase px-3 pt-6 mb-2">Campus & Clinical</span>
+
+                    <!-- Faculty Staff Directory -->
+                    <a href="{{ route('admin.staff.index') }}" class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-semibold transition {{ request()->routeIs('admin.staff*') ? 'bg-blue-950 text-white border-l-4 border-teal-500' : 'hover:bg-slate-800 hover:text-white' }}">
+                        <i data-lucide="users" class="w-4 h-4"></i>
+                        <span>Faculty & Mentors</span>
+                    </a>
+
+                    <!-- Infrastructure & Labs -->
+                    <a href="{{ route('admin.infrastructure') }}" class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-semibold transition {{ request()->routeIs('admin.infrastructure*') ? 'bg-blue-950 text-white border-l-4 border-teal-500' : 'hover:bg-slate-800 hover:text-white' }}">
+                        <i data-lucide="microscope" class="w-4 h-4"></i>
+                        <span>Infrastructure & Labs</span>
+                    </a>
+
+                    <!-- Clinical Postings -->
+                    <a href="{{ route('admin.clinical') }}" class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-semibold transition {{ request()->routeIs('admin.clinical*') ? 'bg-blue-950 text-white border-l-4 border-teal-500' : 'hover:bg-slate-800 hover:text-white' }}">
+                        <i data-lucide="building-2" class="w-4 h-4"></i>
+                        <span>Clinical Training</span>
+                    </a>
+
+                    <!-- Placements & Success -->
+                    <a href="{{ route('admin.placements') }}" class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-semibold transition {{ request()->routeIs('admin.placements*') ? 'bg-blue-950 text-white border-l-4 border-teal-500' : 'hover:bg-slate-800 hover:text-white' }}">
+                        <i data-lucide="trending-up" class="w-4 h-4"></i>
+                        <span>Placements & Alumni</span>
+                    </a>
+
                     <span class="block text-[10px] font-extrabold tracking-widest text-slate-500 uppercase px-3 pt-6 mb-2">Structure & Media</span>
                     
                     <!-- Menus (Admin, Superadmin) -->
@@ -117,12 +155,6 @@
                     <a href="{{ route('admin.leadership.index') }}" class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-semibold transition {{ request()->routeIs('admin.leadership*') ? 'bg-blue-950 text-white border-l-4 border-teal-500' : 'hover:bg-slate-800 hover:text-white' }}">
                         <i data-lucide="award" class="w-4 h-4"></i>
                         <span>Leadership Messages</span>
-                    </a>
-
-                    <!-- Faculty Staff Directory (Admin, Superadmin) -->
-                    <a href="{{ route('admin.staff.index') }}" class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm font-semibold transition {{ request()->routeIs('admin.staff*') ? 'bg-blue-950 text-white border-l-4 border-teal-500' : 'hover:bg-slate-800 hover:text-white' }}">
-                        <i data-lucide="users" class="w-4 h-4"></i>
-                        <span>Faculty Members</span>
                     </a>
                 @endif
             </div>
@@ -155,7 +187,7 @@
             @endif
 
             <!-- Errors alert block -->
-            @if ($errors->any())
+            @if(isset($errors) && $errors->any())
                 <div class="mb-6 p-4 bg-red-50 border-l-4 border-red-500 text-red-800 text-xs rounded shadow-sm">
                     <ul class="list-disc pl-4 space-y-1">
                         @foreach ($errors->all() as $error)

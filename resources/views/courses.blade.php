@@ -1,20 +1,26 @@
 @extends('layouts.app')
 
-@section('title', 'B.Sc. Nursing (4-Year Degree Programme) | MB College of Paramedical & Nursing Education, Kota')
+@section('title', ($courseSetting->title ?? 'B.Sc. Nursing (4-Year Degree Programme)') . ' | MB College of Paramedical & Nursing Education, Kota')
 
 @section('content')
 <!-- Page Header -->
 <div class="bg-gradient-to-r from-blue-950 via-blue-900 to-teal-900 text-white py-16 md:py-20 relative overflow-hidden">
     <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        @if(!empty($courseSetting->badge_text))
         <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-500/20 text-teal-300 text-xs font-bold uppercase tracking-wider mb-4 border border-teal-400/30">
             <i data-lucide="award" class="w-3.5 h-3.5"></i>
-            Approved 4-Year Degree Programme
+            {{ $courseSetting->badge_text }}
         </div>
-        <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-3">Bachelor of Science in Nursing (B.Sc. Nursing)</h2>
+        @endif
+        <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-3">
+            {{ $courseSetting->title ?? 'Bachelor of Science in Nursing (B.Sc. Nursing)' }}
+        </h2>
+        @if(!empty($courseSetting->subheading))
         <p class="text-slate-200 text-sm md:text-base max-w-2xl leading-relaxed">
-            Our premier 4-year undergraduate degree program recognized by the Indian Nursing Council (INC), Rajasthan Nursing Council (RNC), and affiliated to Rajasthan University of Health Sciences (RUHS), Jaipur.
+            {{ $courseSetting->subheading }}
         </p>
+        @endif
     </div>
 </div>
 
@@ -25,7 +31,7 @@
         <span>/</span>
         <a href="{{ route('courses') }}" class="hover:text-blue-900">Academics</a>
         <span>/</span>
-        <span class="font-semibold text-slate-700">B.Sc. Nursing (4 Years)</span>
+        <span class="font-semibold text-slate-700">{{ $courseSetting->title ?? 'B.Sc. Nursing (4 Years)' }}</span>
     </div>
 </div>
 
@@ -34,39 +40,39 @@
 
     <!-- Top Key Highlights Grid -->
     <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col items-center text-center">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col items-center text-center hover:shadow-md transition">
             <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-900 flex items-center justify-center mb-3">
                 <i data-lucide="clock" class="w-6 h-6"></i>
             </div>
             <span class="text-xs text-slate-500 font-semibold uppercase">Duration</span>
-            <h4 class="text-lg font-extrabold text-blue-950 mt-1">4 Years</h4>
+            <h4 class="text-lg font-extrabold text-blue-950 mt-1">{{ $courseSetting->duration ?? '4 Years' }}</h4>
             <p class="text-[11px] text-slate-500 mt-0.5">Full-Time Degree</p>
         </div>
 
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col items-center text-center">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col items-center text-center hover:shadow-md transition">
             <div class="w-12 h-12 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center mb-3">
                 <i data-lucide="users" class="w-6 h-6"></i>
             </div>
             <span class="text-xs text-slate-500 font-semibold uppercase">Approved Intake</span>
-            <h4 class="text-lg font-extrabold text-blue-950 mt-1">60 Seats</h4>
+            <h4 class="text-lg font-extrabold text-blue-950 mt-1">{{ $courseSetting->intake_seats ?? '60 Seats' }}</h4>
             <p class="text-[11px] text-slate-500 mt-0.5">Per Academic Year</p>
         </div>
 
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col items-center text-center">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col items-center text-center hover:shadow-md transition">
             <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center mb-3">
                 <i data-lucide="building" class="w-6 h-6"></i>
             </div>
             <span class="text-xs text-slate-500 font-semibold uppercase">Affiliation</span>
-            <h4 class="text-lg font-extrabold text-blue-950 mt-1">RUHS, Jaipur</h4>
+            <h4 class="text-lg font-extrabold text-blue-950 mt-1">{{ $courseSetting->affiliation ?? 'RUHS, Jaipur' }}</h4>
             <p class="text-[11px] text-slate-500 mt-0.5">State Health University</p>
         </div>
 
-        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col items-center text-center">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col items-center text-center hover:shadow-md transition">
             <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center mb-3">
                 <i data-lucide="check-circle-2" class="w-6 h-6"></i>
             </div>
             <span class="text-xs text-slate-500 font-semibold uppercase">Recognition</span>
-            <h4 class="text-lg font-extrabold text-blue-950 mt-1">INC & RNC</h4>
+            <h4 class="text-lg font-extrabold text-blue-950 mt-1">{{ $courseSetting->approvals ?? 'INC & RNC' }}</h4>
             <p class="text-[11px] text-slate-500 mt-0.5">Govt. of Rajasthan</p>
         </div>
     </div>
@@ -79,14 +85,18 @@
             <div class="space-y-3">
                 <span class="text-xs font-extrabold text-teal-600 uppercase tracking-wider block">Course Overview</span>
                 <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950 leading-tight">
-                    Preparing Tomorrow's Compassionate Nursing Leaders
+                    {{ $courseSetting->overview_title ?? "Preparing Tomorrow's Compassionate Nursing Leaders" }}
                 </h3>
+                @if(!empty($courseSetting->overview_p1))
                 <p class="text-sm text-slate-600 leading-relaxed">
-                    The Bachelor of Science in Nursing (B.Sc. Nursing) is a comprehensive four-year professional degree program designed to equip students with the advanced medical knowledge, clinical skills, critical thinking, and humanitarian values essential for modern patient-centered healthcare.
+                    {{ $courseSetting->overview_p1 }}
                 </p>
+                @endif
+                @if(!empty($courseSetting->overview_p2))
                 <p class="text-sm text-slate-600 leading-relaxed">
-                    At <strong>MB College of Paramedical & Nursing Education, Kota</strong>, our B.Sc. Nursing scholars undergo intensive classroom instruction, state-of-the-art laboratory simulations, and extensive clinical rotations at Kota's premier multi-specialty government and private medical centers.
+                    {{ $courseSetting->overview_p2 }}
                 </p>
+                @endif
             </div>
 
             <!-- Key Program Objectives -->
@@ -123,39 +133,51 @@
                 <p class="text-xs text-slate-300 mt-1">As per the <strong>Indian Nursing Council (INC)</strong>:</p>
             </div>
 
-            <!-- Bulleted Eligibility Criteria exactly from the client document -->
+            <!-- Bulleted Eligibility Criteria -->
             <ul class="space-y-3.5 text-xs md:text-sm text-slate-200">
+                @if(!empty($courseSetting->inc_eligibility_p1))
                 <li class="flex items-start gap-3">
                     <span class="w-2 h-2 rounded-full bg-teal-400 flex-shrink-0 mt-1.5"></span>
-                    <span>Passed <strong>10+2 / equivalent examination</strong> from a recognized board.</span>
+                    <span>{{ $courseSetting->inc_eligibility_p1 }}</span>
                 </li>
+                @endif
+                @if(!empty($courseSetting->inc_eligibility_p2))
                 <li class="flex items-start gap-3">
                     <span class="w-2 h-2 rounded-full bg-teal-400 flex-shrink-0 mt-1.5"></span>
-                    <span>Must have studied <strong>Physics, Chemistry, Biology (PCB) and English</strong>.</span>
+                    <span>{{ $courseSetting->inc_eligibility_p2 }}</span>
                 </li>
+                @endif
+                @if(!empty($courseSetting->inc_eligibility_p3))
                 <li class="flex items-start gap-3">
                     <span class="w-2 h-2 rounded-full bg-teal-400 flex-shrink-0 mt-1.5"></span>
-                    <span>Minimum <strong>45% aggregate marks</strong> in the qualifying examination (40% for SC/ST/OBC candidates as applicable).</span>
+                    <span>{{ $courseSetting->inc_eligibility_p3 }}</span>
                 </li>
+                @endif
+                @if(!empty($courseSetting->inc_eligibility_p4))
                 <li class="flex items-start gap-3">
                     <span class="w-2 h-2 rounded-full bg-teal-400 flex-shrink-0 mt-1.5"></span>
-                    <span><strong>Minimum age:</strong> 17 years on or before 31 December of the year of admission.</span>
+                    <span>{{ $courseSetting->inc_eligibility_p4 }}</span>
                 </li>
+                @endif
+                @if(!empty($courseSetting->inc_eligibility_p5))
                 <li class="flex items-start gap-3">
                     <span class="w-2 h-2 rounded-full bg-teal-400 flex-shrink-0 mt-1.5"></span>
-                    <span>Candidate should be <strong>medically fit</strong>.</span>
+                    <span>{{ $courseSetting->inc_eligibility_p5 }}</span>
                 </li>
+                @endif
             </ul>
 
+            @if(!empty($courseSetting->inc_regulatory_note))
             <div class="pt-4 border-t border-slate-800 text-[11px] text-slate-400 leading-relaxed space-y-2 bg-slate-900/50 p-4 rounded-xl">
                 <p class="text-amber-300 font-bold flex items-center gap-1.5">
                     <i data-lucide="info" class="w-3.5 h-3.5 flex-shrink-0"></i>
                     Important Regulatory Note:
                 </p>
                 <p>
-                    Individual universities or state admission authorities may prescribe additional requirements, so their current admission notification should also be checked. The INC currently lists B.Sc. Nursing as a 4-year programme.
+                    {{ $courseSetting->inc_regulatory_note }}
                 </p>
             </div>
+            @endif
 
             <div class="pt-2">
                 <a href="{{ route('admissions') }}" class="w-full py-3 bg-teal-500 hover:bg-teal-400 text-blue-950 font-bold rounded-xl text-xs flex items-center justify-center gap-2 uppercase tracking-wide transition shadow-lg">
@@ -178,69 +200,28 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <!-- 1st Year -->
+            @forelse($curriculums as $item)
             <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition space-y-3">
                 <div class="flex items-center justify-between border-b border-slate-100 pb-2">
-                    <h5 class="font-extrabold text-base text-blue-950">1st Year</h5>
-                    <span class="text-[10px] font-bold px-2 py-0.5 bg-blue-100 text-blue-800 rounded">Foundation</span>
+                    <h5 class="font-extrabold text-base text-blue-950">{{ $item->year_title }}</h5>
+                    @if(!empty($item->badge))
+                    <span class="text-[10px] font-bold px-2 py-0.5 bg-blue-100 text-blue-800 rounded">{{ $item->badge }}</span>
+                    @endif
                 </div>
                 <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li>• Applied Anatomy & Applied Physiology</li>
-                    <li>• Applied Sociology & Psychology</li>
-                    <li>• Applied Biochemistry & Nutrition</li>
-                    <li>• Nursing Foundations (Theory & Clinical)</li>
-                    <li>• Communicative English</li>
-                    <li>• Health/Nursing Informatics & Technology</li>
+                    @foreach($item->subjects_array as $subject)
+                    <li class="flex items-start gap-1.5">
+                        <span class="text-teal-600 font-bold">•</span>
+                        <span>{{ $subject }}</span>
+                    </li>
+                    @endforeach
                 </ul>
             </div>
-
-            <!-- 2nd Year -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="flex items-center justify-between border-b border-slate-100 pb-2">
-                    <h5 class="font-extrabold text-base text-blue-950">2nd Year</h5>
-                    <span class="text-[10px] font-bold px-2 py-0.5 bg-teal-100 text-teal-800 rounded">Core Medical</span>
-                </div>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li>• Applied Microbiology & Infection Control</li>
-                    <li>• Pharmacology I & II</li>
-                    <li>• Pathology I & II and Genetics</li>
-                    <li>• Adult Health Nursing I (Med-Surg I)</li>
-                    <li>• Adult Health Nursing II (Med-Surg II)</li>
-                    <li>• Professional Values & Ethics</li>
-                </ul>
+            @empty
+            <div class="col-span-full py-8 text-center text-slate-400 bg-white rounded-2xl border border-dashed border-slate-200">
+                <p class="text-sm font-semibold">Curriculum details updating soon.</p>
             </div>
-
-            <!-- 3rd Year -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="flex items-center justify-between border-b border-slate-100 pb-2">
-                    <h5 class="font-extrabold text-base text-blue-950">3rd Year</h5>
-                    <span class="text-[10px] font-bold px-2 py-0.5 bg-amber-100 text-amber-800 rounded">Specializations</span>
-                </div>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li>• Child Health Nursing I & II (Pediatrics)</li>
-                    <li>• Mental Health Nursing I & II (Psychiatry)</li>
-                    <li>• Community Health Nursing I</li>
-                    <li>• Nursing Educational Technology</li>
-                    <li>• Introduction to Forensic Nursing</li>
-                    <li>• Nursing Research & Statistics</li>
-                </ul>
-            </div>
-
-            <!-- 4th Year -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="flex items-center justify-between border-b border-slate-100 pb-2">
-                    <h5 class="font-extrabold text-base text-blue-950">4th Year</h5>
-                    <span class="text-[10px] font-bold px-2 py-0.5 bg-purple-100 text-purple-800 rounded">Internship & OBG</span>
-                </div>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li>• Midwifery / Obstetrics & Gynecology (OBG)</li>
-                    <li>• Community Health Nursing II</li>
-                    <li>• Nursing Management & Leadership</li>
-                    <li>• Integrated Clinical Internship (Hospital Postings)</li>
-                    <li>• Research Project Submission</li>
-                    <li>• Comprehensive Clinical Competency Exam</li>
-                </ul>
-            </div>
+            @endforelse
         </div>
     </div>
 
@@ -251,13 +232,20 @@
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
                 <span class="text-xs font-extrabold text-teal-600 uppercase tracking-wider block mb-1">Tuition & Financials</span>
-                <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950">Fee Structure (B.Sc. Nursing)</h3>
+                <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950">Fee Structure ({{ $courseSetting->title ?? 'B.Sc. Nursing' }})</h3>
                 <p class="text-sm text-slate-500 mt-1">Regulated fee schedule conforming with State Govt. of Rajasthan guidelines.</p>
             </div>
+            @if(!empty($courseSetting->brochure_url))
+            <a href="{{ $courseSetting->brochure_url }}" target="_blank" class="px-4 py-2.5 bg-blue-900 hover:bg-blue-950 text-white font-bold rounded-lg text-xs flex items-center gap-1.5 self-start md:self-auto shadow-sm">
+                <i data-lucide="file-text" class="w-4 h-4"></i>
+                <span>Download Prospectus & Fee Sheet</span>
+            </a>
+            @else
             <a href="{{ route('downloads') }}" class="px-4 py-2.5 bg-blue-900 hover:bg-blue-950 text-white font-bold rounded-lg text-xs flex items-center gap-1.5 self-start md:self-auto shadow-sm">
                 <i data-lucide="file-text" class="w-4 h-4"></i>
                 <span>Download Prospectus & Fee Sheet</span>
             </a>
+            @endif
         </div>
 
         <div class="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm">
@@ -272,41 +260,24 @@
                     </tr>
                 </thead>
                 <tbody class="divide-y divide-slate-100 bg-white">
+                    @forelse($fees as $fee)
                     <tr>
-                        <td class="p-4 font-semibold text-slate-800">Tuition Fee (Annual)</td>
-                        <td class="p-4 text-right text-slate-600">₹ 85,000</td>
-                        <td class="p-4 text-right text-slate-600">₹ 85,000</td>
-                        <td class="p-4 text-right text-slate-600">₹ 85,000</td>
-                        <td class="p-4 text-right text-slate-600">₹ 85,000</td>
+                        <td class="p-4 font-semibold text-slate-800">
+                            {{ $fee->component_name }}
+                            @if(!empty($fee->notes))
+                            <span class="block text-[10px] text-slate-400 font-normal">{{ $fee->notes }}</span>
+                            @endif
+                        </td>
+                        <td class="p-4 text-right text-slate-600 font-semibold">{{ $fee->year_1 }}</td>
+                        <td class="p-4 text-right text-slate-600 font-semibold">{{ $fee->year_2 }}</td>
+                        <td class="p-4 text-right text-slate-600 font-semibold">{{ $fee->year_3 }}</td>
+                        <td class="p-4 text-right text-slate-600 font-semibold">{{ $fee->year_4 }}</td>
                     </tr>
+                    @empty
                     <tr>
-                        <td class="p-4 font-semibold text-slate-800">Clinical Postings & Lab Practical Fee</td>
-                        <td class="p-4 text-right text-slate-600">₹ 15,000</td>
-                        <td class="p-4 text-right text-slate-600">₹ 15,000</td>
-                        <td class="p-4 text-right text-slate-600">₹ 15,000</td>
-                        <td class="p-4 text-right text-slate-600">₹ 15,000</td>
+                        <td colspan="5" class="p-8 text-center text-slate-400">Fee schedule details being updated.</td>
                     </tr>
-                    <tr>
-                        <td class="p-4 font-semibold text-slate-800">Library, Journals & E-Resources</td>
-                        <td class="p-4 text-right text-slate-600">₹ 5,000</td>
-                        <td class="p-4 text-right text-slate-600">₹ 5,000</td>
-                        <td class="p-4 text-right text-slate-600">₹ 5,000</td>
-                        <td class="p-4 text-right text-slate-600">₹ 5,000</td>
-                    </tr>
-                    <tr>
-                        <td class="p-4 font-semibold text-slate-800">Caution Money (One-Time Refundable)</td>
-                        <td class="p-4 text-right text-teal-600 font-bold">₹ 10,000</td>
-                        <td class="p-4 text-right text-slate-400">--</td>
-                        <td class="p-4 text-right text-slate-400">--</td>
-                        <td class="p-4 text-right text-slate-400">--</td>
-                    </tr>
-                    <tr class="bg-slate-50 font-extrabold text-blue-950 text-sm">
-                        <td class="p-4">Total Annual Academic Fee</td>
-                        <td class="p-4 text-right text-blue-900">₹ 1,15,000</td>
-                        <td class="p-4 text-right text-blue-900">₹ 1,05,000</td>
-                        <td class="p-4 text-right text-blue-900">₹ 1,05,000</td>
-                        <td class="p-4 text-right text-blue-900">₹ 1,05,000</td>
-                    </tr>
+                    @endforelse
                 </tbody>
             </table>
         </div>
@@ -328,23 +299,30 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            @forelse($clinicalPartners as $index => $partner)
+            <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-2 hover:shadow-md transition">
+                <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-900 flex items-center justify-center font-bold">{{ $index + 1 }}</div>
+                <h4 class="font-extrabold text-blue-950 text-sm">{{ $partner->name }}</h4>
+                <p class="text-xs text-teal-700 font-semibold">{{ $partner->beds_info }}</p>
+                <p class="text-xs text-slate-500">{{ $partner->description }}</p>
+            </div>
+            @empty
             <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-2">
                 <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-900 flex items-center justify-center font-bold">1</div>
                 <h4 class="font-extrabold text-blue-950 text-sm">MBS Govt. General Hospital, Kota</h4>
                 <p class="text-xs text-slate-500">800+ bedded tertiary hospital offering exposure in emergency, ICU, trauma, and surgical wings.</p>
             </div>
-
             <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-2">
                 <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center font-bold">2</div>
                 <h4 class="font-extrabold text-blue-950 text-sm">JK Lon Mother & Child Hospital, Kota</h4>
                 <p class="text-xs text-slate-500">Dedicated maternal, pediatric ICU (NICU/PICU), and obstetrics care practicals.</p>
             </div>
-
             <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm space-y-2">
                 <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold">3</div>
                 <h4 class="font-extrabold text-blue-950 text-sm">Community Health Centers (CHCs / PHCs)</h4>
                 <p class="text-xs text-slate-500">Field rural and urban health postings for immunization, maternal care, and public hygiene.</p>
             </div>
+            @endforelse
         </div>
     </div>
 
@@ -352,136 +330,69 @@
     <div class="space-y-8" id="career-scope">
         <div>
             <span class="text-xs font-extrabold text-teal-600 uppercase tracking-wider block mb-1">Career & Future Scope</span>
-            <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950">Career & Scope After B.Sc. Nursing</h3>
+            <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950">Career & Scope After {{ $courseSetting->title ?? 'B.Sc. Nursing' }}</h3>
             <p class="text-sm text-slate-600 mt-2 max-w-3xl leading-relaxed">
                 B.Sc. Nursing offers a wide range of career opportunities in hospitals, community health, education, research, administration, and public health.
             </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            
-            <!-- 1. Staff Nurse / Nursing Officer -->
+            @forelse($careers as $career)
             <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
                 <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-900 flex items-center justify-center font-extrabold text-sm">
-                    1
+                    {{ $career->badge_number }}
                 </div>
-                <h4 class="font-extrabold text-base text-blue-950">Staff Nurse / Nursing Officer</h4>
+                <h4 class="font-extrabold text-base text-blue-950">{{ $career->title }}</h4>
                 <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li class="flex items-start gap-2">• Government and private hospitals</li>
-                    <li class="flex items-start gap-2">• Medical colleges and specialty hospitals</li>
-                    <li class="flex items-start gap-2">• Community health centres</li>
+                    @foreach($career->points_array as $point)
+                    <li class="flex items-start gap-2">
+                        <span class="text-teal-600 font-bold">•</span>
+                        <span>{{ $point }}</span>
+                    </li>
+                    @endforeach
                 </ul>
             </div>
-
-            <!-- 2. Community Health Nurse -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-800 flex items-center justify-center font-extrabold text-sm">
-                    2
-                </div>
-                <h4 class="font-extrabold text-base text-blue-950">Community Health Nurse</h4>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li class="flex items-start gap-2">• Primary Health Centres (PHCs)</li>
-                    <li class="flex items-start gap-2">• Community health programmes</li>
-                    <li class="flex items-start gap-2">• School and public health services</li>
-                </ul>
+            @empty
+            <div class="col-span-full py-8 text-center text-slate-400 bg-white rounded-2xl border border-dashed border-slate-200">
+                <p class="text-sm font-semibold">Career opportunities overview being updated.</p>
             </div>
-
-            <!-- 3. Nursing Educator -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-800 flex items-center justify-center font-extrabold text-sm">
-                    3
-                </div>
-                <h4 class="font-extrabold text-base text-blue-950">Nursing Educator</h4>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li class="flex items-start gap-2">• Nursing colleges and schools</li>
-                    <li class="flex items-start gap-2">• Clinical teaching and student supervision</li>
-                    <li class="flex items-start gap-2">• With higher qualifications and experience, opportunities may include Tutor, Lecturer, and Principal roles, subject to applicable regulations.</li>
-                </ul>
-            </div>
-
-            <!-- 4. Specialized Nursing -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-800 flex items-center justify-center font-extrabold text-sm">
-                    4
-                </div>
-                <h4 class="font-extrabold text-base text-blue-950">Specialized Nursing</h4>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li class="flex items-start gap-2">• Intensive Care Unit (ICU)</li>
-                    <li class="flex items-start gap-2">• Operation theatre</li>
-                    <li class="flex items-start gap-2">• Emergency and trauma care</li>
-                    <li class="flex items-start gap-2">• Paediatric, psychiatric, oncology, and cardiac nursing</li>
-                </ul>
-            </div>
-
-            <!-- 5. Government Sector -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-800 flex items-center justify-center font-extrabold text-sm">
-                    5
-                </div>
-                <h4 class="font-extrabold text-base text-blue-950">Government Sector</h4>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li class="flex items-start gap-2">• Opportunities through government hospitals, health departments, AIIMS and other public healthcare institutions, depending on recruitment notifications and eligibility.</li>
-                </ul>
-            </div>
-
-            <!-- 6. Nursing Administration -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="w-10 h-10 rounded-xl bg-purple-50 text-purple-800 flex items-center justify-center font-extrabold text-sm">
-                    6
-                </div>
-                <h4 class="font-extrabold text-base text-blue-950">Nursing Administration</h4>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li class="flex items-start gap-2">• Ward in-charge</li>
-                    <li class="flex items-start gap-2">• Nursing supervisor</li>
-                    <li class="flex items-start gap-2">• Nursing administrator/manager with appropriate experience and qualifications.</li>
-                </ul>
-            </div>
-
-            <!-- 7. Higher Education -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="w-10 h-10 rounded-xl bg-rose-50 text-rose-800 flex items-center justify-center font-extrabold text-sm">
-                    7
-                </div>
-                <h4 class="font-extrabold text-base text-blue-950">Higher Education</h4>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li class="flex items-start gap-2">• M.Sc. Nursing</li>
-                    <li class="flex items-start gap-2">• Post Basic B.Sc. Nursing (for eligible candidates)</li>
-                    <li class="flex items-start gap-2">• Postgraduate/specialty programmes and research-oriented study</li>
-                </ul>
-            </div>
-
-            <!-- 8. Research & Public Health -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyan-800 flex items-center justify-center font-extrabold text-sm">
-                    8
-                </div>
-                <h4 class="font-extrabold text-base text-blue-950">Research & Public Health</h4>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li class="flex items-start gap-2">• Clinical research</li>
-                    <li class="flex items-start gap-2">• Public health programmes</li>
-                    <li class="flex items-start gap-2">• Research organizations and NGOs</li>
-                </ul>
-            </div>
-
-            <!-- 9. International Opportunities -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition space-y-3">
-                <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-900 flex items-center justify-center font-extrabold text-sm">
-                    9
-                </div>
-                <h4 class="font-extrabold text-base text-blue-950">International Opportunities</h4>
-                <ul class="text-xs text-slate-600 space-y-1.5 leading-relaxed">
-                    <li class="flex items-start gap-2">• B.Sc. Nursing graduates may pursue nursing careers abroad, subject to the destination country's registration, licensing, examination, language, and immigration requirements.</li>
-                </ul>
-            </div>
-
+            @endforelse
         </div>
     </div>
+
+    <!-- Course FAQs Section (if any FAQs exist) -->
+    @if($faqs->isNotEmpty())
+    <div class="space-y-8" id="course-faqs" x-data="{ openFaq: null }">
+        <div>
+            <span class="text-xs font-extrabold text-teal-600 uppercase tracking-wider block mb-1">Got Questions?</span>
+            <h3 class="text-2xl md:text-3xl font-extrabold text-blue-950">Frequently Asked Questions</h3>
+            <p class="text-sm text-slate-600 mt-1">Clear answers regarding eligibility, admissions, hospital postings, and degrees.</p>
+        </div>
+
+        <div class="space-y-4 max-w-4xl">
+            @foreach($faqs as $index => $faq)
+            <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden transition">
+                <button @click="openFaq === {{ $index }} ? openFaq = null : openFaq = {{ $index }}" class="w-full p-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm text-blue-950 hover:bg-slate-50 transition">
+                    <span class="flex items-center gap-3">
+                        <i data-lucide="help-circle" class="w-4 h-4 text-teal-600 shrink-0"></i>
+                        <span>{{ $faq->question }}</span>
+                    </span>
+                    <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400 transition transform shrink-0" :class="openFaq === {{ $index }} ? 'rotate-180 text-teal-600' : ''"></i>
+                </button>
+                <div x-show="openFaq === {{ $index }}" x-collapse style="display: none;" class="px-5 pb-5 pt-1 text-xs text-slate-600 leading-relaxed border-t border-slate-100 bg-slate-50/50">
+                    {{ $faq->answer }}
+                </div>
+            </div>
+            @endforeach
+        </div>
+    </div>
+    @endif
 
     <!-- Call to Action Banner -->
     <div class="bg-gradient-to-r from-blue-950 to-blue-900 text-white p-8 md:p-12 rounded-3xl text-center space-y-6">
         <h3 class="text-2xl md:text-3xl font-extrabold">Ready to Begin Your Nursing Career?</h3>
         <p class="text-slate-300 text-xs md:text-sm max-w-xl mx-auto leading-relaxed">
-            Admissions for the 2026-27 session of B.Sc. Nursing (4-Year Degree) are currently open. Contact our admission desk or submit your inquiry online.
+            Admissions for the 2026-27 session of {{ $courseSetting->title ?? 'B.Sc. Nursing (4-Year Degree)' }} are currently open. Contact our admission desk or submit your inquiry online.
         </p>
         <div class="flex flex-wrap justify-center gap-4">
             <a href="{{ route('admissions') }}" class="px-6 py-3 bg-teal-500 hover:bg-teal-400 text-blue-950 font-bold rounded-xl text-sm transition shadow-lg flex items-center gap-2">

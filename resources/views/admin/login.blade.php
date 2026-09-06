@@ -30,23 +30,9 @@
         
         <!-- Header -->
         <div class="bg-blue-950 text-white p-6 text-center space-y-3">
-            <div class="flex items-stretch justify-center select-none text-white leading-none tracking-normal max-w-max mx-auto shadow">
-                <!-- Green MB Block -->
-                <div class="bg-[#72B143] px-3.5 flex items-center justify-center font-extrabold text-xl tracking-tighter rounded-l-md">
-                    MB
-                </div>
-                <!-- Right double block -->
-                <div class="flex flex-col text-left">
-                    <!-- Orange Top Block -->
-                    <div class="bg-[#D86B3F] py-1 px-2 font-extrabold text-[8px] uppercase tracking-wider">
-                        College of Paramedical &
-                    </div>
-                    <!-- Blue Bottom Block -->
-                    <div class="bg-[#285392] py-1 px-2 font-black text-[10px] uppercase tracking-wide rounded-br-md">
-                        Nursing Education
-                    </div>
-                </div>
-            </div>
+            <a href="{{ route('home') }}" class="inline-flex items-center justify-center bg-white p-2 rounded-xl shadow mx-auto">
+                <img src="{{ asset('images/logo.png') }}" alt="MB College of Nursing" class="h-12 w-auto object-contain">
+            </a>
             <h3 class="font-extrabold text-base tracking-wide uppercase text-slate-200 mt-2">Administrative Login</h3>
         </div>
 
